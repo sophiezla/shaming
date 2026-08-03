@@ -73,36 +73,16 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="quarto" class="level2">
-<h2 class="anchored" data-anchor-id="quarto">Quarto</h2>
-<p>Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see <a href="https://quarto.org" class="uri">https://quarto.org</a>.</p>
-</section>
-<section id="running-code" class="level2">
-<h2 class="anchored" data-anchor-id="running-code">Running Code</h2>
-<p>When you click the <strong>Render</strong> button a document will be generated that includes both content and the output of embedded code. You can embed code like this:</p>
-<div class="cell">
-<div class="cell-output cell-output-stdout">
-<pre><code>[1] 2</code></pre>
-</div>
-</div>
-<p>You can add options to executable code like this</p>
-<div class="cell">
-<div class="cell-output cell-output-stdout">
-<pre><code>[1] 4</code></pre>
-</div>
-</div>
-<p>The <code>echo: false</code> option disables the printing of code (only output is displayed).</p>
 <div class="cell">
 <div class="cell-output-display">
 <div>
 <figure class="figure">
-<p><img src="analysis_files/figure-html/unnamed-chunk-5-1.png" class="img-fluid figure-img" width="672"></p>
+<p><img src="analysis_files/figure-html/unnamed-chunk-4-1.png" class="img-fluid figure-img" width="672"></p>
 </figure>
 </div>
 </div>
 </div>
-<p>Voter mobilization is a perennial campaign question: which messaging — if any — gets registered voters who would otherwise stay home to actually show up. Using a 10,000-voter random sample from the 344,084-voter Gerber-Green-Larimer 2006 randomized field experiment in Michigan, we estimate the average causal effect of the Neighbors postcard on the share of registered voters who cast a ballot in the August 2006 primary.</p>
-</section>
+<p>Voter mobilization is a perennial campaign question: which messaging — if any — gets registered voters who would otherwise stay home to actually show up. Using a 10,000-voter random sample from the 344,084-voter Gerber-Green-Larimer 2006 randomized field experiment in Michigan, we estimate the average causal effect of the Neighbors postcard on the share of registered voters who cast a ballot in the August 2006 primary. One concern is that random assignment happened at the household, not the voter, level: two voters at the same address always shared a treatment arm, which slightly understates our standard errors and means our 95% confidence intervals are mildly optimistic. We model voter turnout as a Bernoulli variable which is a logistic function of treatment, voter class, the treatment-by-voter-class interaction, age, and sex. We estimate that the Neighbors postcard raises the share of registered voters who cast a ballot by about 7.2 percentage points (95% CI: 4.2 to 10.1 pp), with the effect clearest among Sometimes Vote voters (9.6 pp) and imprecisely estimated for Rarely Vote (0.5 pp) and Always Vote (4.8 pp) voters, whose intervals span zero. Three reasons this estimate may be optimistic: our confidence intervals are computed at the voter level even though treatment was assigned at the household level; the experiment is twenty years and one state removed from a hypothetical 2026 Texas campaign, and voters have likely habituated to the social-pressure format since 2006; and we report an intent-to-treat effect (assignment, not delivery), which is the right number for a campaign’s cost-effectiveness math but understates the effect on voters who actually read the postcard.</p>
 
 </main>
 <!-- /main column -->
